@@ -1,0 +1,10 @@
+# ninja log v6
+5	69	7838883189993842	RecursiveSudokuSolver/CMakeFiles/RecursiveSudokuSolver.dir/ValidSpot.cpp.obj	20fd4df4bace5183
+43	786	7833892143484035	RecursiveSudokuSolver/CMakeFiles/RecursiveSudokuSolver.dir/RecursiveSudokuSolver.cpp.obj	cda1c803c9066159
+51	1316	7838924608118308	RecursiveSudokuSolver/CMakeFiles/RecursiveSudokuSolver.dir/Solver.cpp.obj	986895885820508
+91	375	7838929595524753	RecursiveSudokuSolver/RecursiveSudokuSolver.exe	872d4fbf901b09a0
+137	736	7833889039170055	RecursiveSudokuSolver/CMakeFiles/RecursiveSudokuSolver.dir/SudokuRules.cpp.obj	12964e47a12b98de
+10	90	7838929594706348	RecursiveSudokuSolver/CMakeFiles/RecursiveSudokuSolver.dir/SudokuPuzzles.cpp.obj	a48104a8ae28078d
+84	2624	7839066875581515	RecursiveSudokuSolver/CMakeFiles/RecursiveSudokuSolver.dir/SudokuPuzzles.cpp.obj	a48104a8ae28078d
+70	2635	7839066875437760	RecursiveSudokuSolver/CMakeFiles/RecursiveSudokuSolver.dir/Solver.cpp.obj	986895885820508
+2636	3113	7839066901111075	RecursiveSudokuSolver/RecursiveSudokuSolver.exe	872d4fbf901b09a0
